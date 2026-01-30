@@ -1,0 +1,11 @@
+Explain how GitHub API works and how to get user data using a username.
+
+Give me a simple example of fetch API with async and await in JavaScript.
+
+How to handle 404 error when user is not found in fetch API?
+
+How to show a loading message while data is being fetched from an API?
+
+How can I fetch GitHub repositories using the repos_url from user API?
+
+How to make links from API data open in a new browser tab?

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dev Detective 🔍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>Dev Detective 🕵️‍♂️</h1>
+    <p class="tagline">Search any GitHub developer in the world</p>
+
+    <!-- Search  -->
+    <form id="searchForm">
+      <input 
+        type="text" 
+        id="usernameInput" 
+        placeholder="Enter GitHub username..." 
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+
+   
+    <p id="loading" class="hidden">Loading...</p>
+
+    <!-- Error -->
+    <p id="error" class="error hidden">User not found ❌</p>
+
+   
+    <div id="profile" class="profile hidden">
+      <img id="avatar" />
+      <div class="info">
+        <h2 id="name"></h2>
+        <p id="bio"></p>
+        <p><strong>Joined:</strong> <span id="joinDate"></span></p>
+        <a id="portfolio" target="_blank">Portfolio</a>
+      </div>
+    </div>
+
+    <!-- Repositories -->
+    <div id="repos" class="repos hidden">
+      <h3>Latest Repositories</h3>
+      <ul id="repoList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
